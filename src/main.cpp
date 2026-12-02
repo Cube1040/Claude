@@ -102,7 +102,7 @@ private:
         req.userAgent("");
         req.header("Content-Type", "application/x-www-form-urlencoded");
         req.bodyString(fmt::format("targetAccountID={}&secret={}", m_current, GD_SECRET));
-        req.timeout(std::chrono::seconds(10));
+        req.timeout(asp::Duration::fromSecs(10));
 
         m_task.spawn(
             "Message Glow: user info",
