@@ -1,0 +1,65 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "local.message-glow",
+	"name": "Message Glow",
+	"version": "v1.0.0",
+	"developer": "local",
+	"description": "Lässt Creator-Namen in Levellisten leuchten, wenn der Account Nachrichten von allen erlaubt.",
+	"tags": ["online", "utility", "interface"],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Aktiviert",
+			"description": "Creator-Namen in Levellisten (Recent, Suche usw.) markieren.",
+			"default": true
+		},
+		"glow-color": {
+			"type": "rgb",
+			"name": "Farbe: Nachrichten offen",
+			"description": "Farbe für Accounts, die Nachrichten von <cg>allen</c> erlauben.",
+			"default": [80, 255, 120]
+		},
+		"pulse": {
+			"type": "bool",
+			"name": "Pulsierendes Leuchten",
+			"description": "Lässt den Namen leicht pulsieren, damit er beim Scrollen auffällt.",
+			"default": true
+		},
+		"show-icon": {
+			"type": "bool",
+			"name": "Brief-Symbol anzeigen",
+			"description": "Zeigt zusätzlich ein kleines Brief-Symbol neben dem Namen.",
+			"default": true
+		},
+		"show-friends-only": {
+			"type": "bool",
+			"name": "\"Nur Freunde\" auch markieren",
+			"description": "Markiert auch Accounts, die nur Nachrichten von Freunden erlauben (in einer eigenen Farbe). Die kannst du nur anschreiben, wenn ihr befreundet seid.",
+			"default": false
+		},
+		"friends-color": {
+			"type": "rgb",
+			"name": "Farbe: nur Freunde",
+			"description": "Farbe für Accounts, die nur Nachrichten von Freunden erlauben.",
+			"default": [255, 190, 60]
+		},
+		"request-delay": {
+			"type": "float",
+			"name": "Pause zwischen Abfragen (Sek.)",
+			"description": "Wartezeit zwischen zwei Profil-Abfragen an den GD-Server. Kleiner = schneller, aber zu kleine Werte können zu einem temporären Rate-Limit führen.",
+			"default": 0.6,
+			"min": 0.2,
+			"max": 5.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.1
+			}
+		}
+	}
+}
